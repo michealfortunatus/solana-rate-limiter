@@ -1,0 +1,30 @@
+# Rust build artifacts
+target/
+**/*.rs.bk
+Cargo.lock
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Anchor
+.anchor/
+app/node_modules/
+app/dist/
+app/.next/
+
+# Solana keypairs (NEVER commit secret keys)
+test-keypairs/
+*.json
+!package.json
+!tsconfig.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+.env.local

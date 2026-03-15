@@ -1,0 +1,30 @@
+{
+  "name": "solana-rate-limiter",
+  "version": "0.1.0",
+  "description": "On-chain token-bucket rate limiter — a Web2 backend pattern rebuilt as a Solana program",
+  "license": "MIT",
+  "scripts": {
+    "build": "anchor build",
+    "deploy": "anchor deploy",
+    "test": "anchor test",
+    "test:skip-local": "anchor test --skip-local-validator",
+    "cli": "ts-node client/cli.ts",
+    "app": "cd app && npm run dev",
+    "lint": "eslint 'tests/**/*.ts' 'client/**/*.ts'"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.1",
+    "@solana/web3.js": "^1.91.8"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.1.0",
+    "@types/chai": "^4.3.0",
+    "@types/mocha": "^9.0.0",
+    "@types/node": "^18.0.0",
+    "chai": "^4.3.4",
+    "mocha": "^9.0.3",
+    "ts-mocha": "^10.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}
